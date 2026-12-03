@@ -1,20 +1,26 @@
 # FontRunner
 
+See the fonts installed on your PC, add new ones, remove the ones you don't want, and save your own fonts to a zip you can add back later. It can hide the fonts that came with Windows, so you only see the ones you added.
+
 > This application is built by AI. I made this for myself and I'm uploading it to GitHub for backup and to share in case anyone can get any use out of it. It's pretty specific to my setup and my needs, but if you can get any use out of it, then enjoy.
 >
 > Use at your own risk. I offer no warranty or guarantees for this software.
 
 ## Download
 
-**Latest version: v1.2** (Oct 8, 2026)
+**Latest version: v1.3** (Dec 3, 2026)
 
-- [FontRunner_v1.2_no-install.zip](https://github.com/codenomics/FontRunner/releases/download/v1.2/FontRunner_v1.2_no-install.zip) - 98 KB
-- [FontRunner_v1.2_Setup.exe](https://github.com/codenomics/FontRunner/releases/download/v1.2/FontRunner_v1.2_Setup.exe) - 167 KB
-- [FontRunner_v1.2_source.zip](https://github.com/codenomics/FontRunner/releases/download/v1.2/FontRunner_v1.2_source.zip) - 84 KB
+- [FontRunner_v1.3_no-install.zip](https://github.com/codenomics/FontRunner/releases/download/v1.3/FontRunner_v1.3_no-install.zip) - 109 KB
+- [FontRunner_v1.3_Setup.exe](https://github.com/codenomics/FontRunner/releases/download/v1.3/FontRunner_v1.3_Setup.exe) - 178 KB
+- [FontRunner_v1.3_source.zip](https://github.com/codenomics/FontRunner/releases/download/v1.3/FontRunner_v1.3_source.zip) - 95 KB
 
-What's new in v1.2:
+What's new in v1.3:
 
-- updater versioning fix**
+- Pick or drop one or more zips and get a list of the fonts inside to choose from
+- Each zip's fonts sit together under a small divider with the zip's name
+- Anything that isn't a font, and fonts you already have, are listed but left unticked
+- The big font preview window can be resized and maximized
+- 15 themes to choose from (Themes button at the bottom right), including a light one
 
 Older versions are on the [Releases page](https://github.com/codenomics/FontRunner/releases).
 
@@ -41,15 +47,6 @@ Want to see how it works, or build it yourself? Download the file ending in `_so
 ## More details
 
 ```
-FONTRUNNER
-==========
-
-See the fonts installed on your PC, add new ones, remove the ones you
-don't want, and save your own fonts to a zip you can add back later.
-It can hide the fonts that came with Windows, so you only see the ones
-you added.
-
-
 GETTING STARTED
 ---------------
 Pick one. Both give you the same app.
@@ -94,7 +91,8 @@ that is drawn in each font. All of these are remembered.
 Each row is one font family. Click a row to tick it (Shift+click ticks a
 range, Ctrl+A ticks everything you can see). Double-click a row for a big
 preview: the whole alphabet and every style of that font. Use the Smaller
-and Bigger buttons there to see it at sizes from 12 to 128 px. The small folder
+and Bigger buttons there to see it at sizes from 12 to 128 px. The
+window can be resized or maximized to see big sizes. The small folder
 icon on the row shows the font file in File Explorer.
 Fonts that came with Windows have a WINDOWS tag and can't be ticked, so
 you can't break Windows by accident.
@@ -105,6 +103,12 @@ you can't break Windows by accident.
 - Add fonts...      pick font files (.ttf .otf .ttc .otc) or zips. You can
                     also drop files, folders or zips on the window.
                     Fonts are installed just for you - no admin password.
+                    When zips are involved (one or several at once),
+                    FontRunner opens them first and shows a list of what is
+                    inside. Fonts are ticked; files that aren't fonts, fonts
+                    that are already installed and repeats are shown but
+                    left unticked. Untick what you don't want, then click
+                    Install fonts.
 - Export zip...     with nothing ticked: all the fonts you installed go into
                     one zip (in a group: that group's fonts). With some
                     ticked: only those.
@@ -143,6 +147,10 @@ GOOD TO KNOW
   notice added or removed fonts.
 - If Windows is still using a removed font, FontRunner finishes deleting
   the file the next time it opens.
+- Themes: the Themes button at the bottom right lets you pick a look (15 to
+  choose from, including a light one). FontRunner offers to restart so the
+  new colors show.
+
 - Updates: when FontRunner starts it checks GitHub for a newer version (it only
   reads the public release page; nothing is sent). If you used the installer,
   Update now downloads and runs the new installer for you. If you use the
