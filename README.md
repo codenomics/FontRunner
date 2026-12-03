@@ -21,6 +21,7 @@ What's new in v1.3:
 - Anything that isn't a font, and fonts you already have, are listed but left unticked
 - The big font preview window can be resized and maximized
 - 15 themes to choose from (Themes button at the bottom right), including a light one
+- Ctrl+Backspace and Ctrl+Delete now remove a whole word in the text boxes
 
 Older versions are on the [Releases page](https://github.com/codenomics/FontRunner/releases).
 
